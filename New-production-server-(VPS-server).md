@@ -1,8 +1,7 @@
-New VPS as production server - where it will be CI/CD deployed.
+New VPS on Hetzner as a production server - where it will be CI/CD deployed.
 
 Here’s a clean **Markdown version** you can save as `VPS_DEPLOYMENT_SETUP.md` in your repo or notes:
 
-````markdown
 # 🚀 VPS Deployment Setup with GitHub Actions + Deploy User
 
 This guide describes how to set up a secure VPS deployment workflow using Docker, GitHub Actions, and a dedicated non-root user.
@@ -138,4 +137,3 @@ jobs:
 ```
 
 Would you like me to also add a **section on recommended VPS directory structure** (e.g., `/var/www/myapp`, `/var/lib/docker/volumes`, logs) so you don’t have to think about where to put things each time?
-```
